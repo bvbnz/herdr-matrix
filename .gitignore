@@ -1,0 +1,8 @@
+# Written by Herdr when it checks a mod, and by Python. Never part of the mod.
+gpui-kit.d.ts
+jsconfig.json
+__pycache__/
+*.pyc
+.DS_Store
+# Each person's own data, if a copy ever lands here.
+data/

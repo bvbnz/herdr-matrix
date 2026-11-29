@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <rect width="320" height="200" rx="8" fill="#000"/>
+  <g font-family="monospace" font-size="7" fill="#00c934" opacity=".55">
+    <text x="8" y="40">ア 7</text><text x="8" y="52">ﾂ</text><text x="22" y="64">ヌ 2</text>
+    <text x="300" y="30">ｶ</text><text x="300" y="42">9</text><text x="290" y="54">ネ</text>
+  </g>
+  <rect x="6" y="6" width="62" height="188" rx="4" fill="#020804" stroke="#0f3d1e"/>
+  <rect x="12" y="14" width="40" height="4" rx="2" fill="#00ff41"/>
+  <rect x="12" y="26" width="48" height="3" rx="1.5" fill="#9fe6b4" opacity=".7"/>
+  <rect x="12" y="34" width="44" height="3" rx="1.5" fill="#9fe6b4" opacity=".5"/>
+  <rect x="12" y="42" width="46" height="3" rx="1.5" fill="#9fe6b4" opacity=".5"/>
+  <rect x="12" y="62" width="30" height="3" rx="1.5" fill="#00ff41"/>
+  <circle cx="15" cy="74" r="2.5" fill="#ffb000"/><rect x="21" y="72.5" width="36" height="3" rx="1.5" fill="#fff" opacity=".8"/>
+  <circle cx="15" cy="84" r="2.5" fill="#00ff41"/><rect x="21" y="82.5" width="32" height="3" rx="1.5" fill="#fff" opacity=".6"/>
+  <circle cx="15" cy="94" r="2.5" fill="#cfffe0"/><rect x="21" y="92.5" width="34" height="3" rx="1.5" fill="#fff" opacity=".5"/>
+  <rect x="74" y="6" width="166" height="12" rx="3" fill="#020804" stroke="#0f3d1e"/>
+  <rect x="78" y="10" width="26" height="4" rx="2" fill="#0d3319" stroke="#00ff41" stroke-width=".6"/>
+  <rect x="74" y="22" width="80" height="118" rx="4" fill="#000" stroke="#00ff41"/>
+  <rect x="80" y="30" width="50" height="2.5" rx="1" fill="#fff" opacity=".7"/>
+  <rect x="80" y="36" width="62" height="2.5" rx="1" fill="#00ff41" opacity=".7"/>
+  <rect x="80" y="42" width="40" height="2.5" rx="1" fill="#fff" opacity=".5"/>
+  <rect x="158" y="22" width="82" height="118" rx="4" fill="#000" stroke="#0f3d1e"/>
+  <rect x="164" y="30" width="56" height="2.5" rx="1" fill="#fff" opacity=".5"/>
+  <rect x="164" y="36" width="44" height="2.5" rx="1" fill="#9fe6b4" opacity=".5"/>
+  <rect x="244" y="6" width="70" height="134" rx="4" fill="#020804" stroke="#0f3d1e"/>
+  <g fill="#9fe6b4" opacity=".6"><rect x="248" y="10" width="7" height="7" rx="1.5"/><rect x="258" y="10" width="7" height="7" rx="1.5"/><rect x="268" y="10" width="7" height="7" rx="1.5"/><rect x="278" y="10" width="7" height="7" rx="1.5"/><rect x="288" y="10" width="7" height="7" rx="1.5"/><rect x="298" y="10" width="7" height="7" rx="1.5"/></g>
+  <rect x="250" y="26" width="58" height="3" rx="1.5" fill="#00ff41"/>
+  <rect x="250" y="34" width="50" height="3" rx="1.5" fill="#0c3a1b"/><rect x="250" y="34" width="49" height="3" rx="1.5" fill="#ff4d3d"/>
+  <rect x="250" y="42" width="50" height="3" rx="1.5" fill="#0c3a1b"/><rect x="250" y="42" width="28" height="3" rx="1.5" fill="#00ff41"/>
+  <rect x="74" y="146" width="240" height="48" rx="4" fill="#020804" stroke="#0f3d1e"/>
+  <rect x="78" y="150" width="40" height="40" rx="3" fill="#0b1a10" stroke="#1a6b33"/>
+  <circle cx="98" cy="164" r="7" fill="#1c2b20"/><rect x="88" y="174" width="20" height="14" rx="3" fill="#1c2b20"/>
+  <rect x="94" y="162" width="9" height="2.5" rx="1" fill="#000"/>
+  <text x="124" y="158" font-family="monospace" font-size="6.5" fill="#00ff41">SMITH  RUNNING</text>
+  <rect x="190" y="153" width="34" height="3" rx="1.5" fill="#0c3a1b"/><rect x="190" y="153" width="14" height="3" rx="1.5" fill="#00ff41"/>
+  <rect x="230" y="153" width="34" height="3" rx="1.5" fill="#0c3a1b"/><rect x="230" y="153" width="20" height="3" rx="1.5" fill="#00ff41"/>
+  <rect x="270" y="153" width="34" height="3" rx="1.5" fill="#0c3a1b"/><rect x="270" y="153" width="33" height="3" rx="1.5" fill="#ff4d3d"/>
+  <rect x="124" y="166" width="120" height="2.5" rx="1" fill="#9fe6b4" opacity=".7"/>
+  <rect x="124" y="174" width="96" height="2.5" rx="1" fill="#fff" opacity=".8"/>
+  <rect x="124" y="182" width="22" height="6" rx="1.5" fill="#00ff41"/><rect x="150" y="182" width="22" height="6" rx="1.5" fill="none" stroke="#9fe6b4" stroke-width=".6"/>
+</svg>
